@@ -1,8 +1,9 @@
 "use client";
 
+import { Suspense } from "react";
 import { useSearchParams } from "next/navigation";
 
-export default function BookingSuccessPage() {
+function BookingSuccessContent() {
   const searchParams = useSearchParams();
 
   const ref = searchParams.get("ref");
@@ -36,46 +37,38 @@ export default function BookingSuccessPage() {
             <p><strong>Flight Number:</strong> {flight}</p>
             <p><strong>Route:</strong> {from} → {to}</p>
 
-            <p>
-              <strong>Departure:</strong>{" "}
-              {departure
-                ? new Date(departure).toLocaleString()
-                : "-"}
-            </p>
+            <p><strong>Departure:</strong> {departure ? new Date(departure).toLocaleString() : "-"}</p>
+            <p><strong>Arrival:</strong> {arrival ? new Date(arrival).toLocaleString() : "-"}</p>
 
-            <p>
-              <strong>Arrival:</strong>{" "}
-              {arrival
-                ? new Date(arrival).toLocaleString()
-                : "-"}
-            </p>
-
-            <p>
-              <strong>Price:</strong> ${price}
-            </p>
-
-            <p>
-              <strong>Status:</strong> Confirmed
-            </p>
+            <p><strong>Price:</strong> ${price}</p>
+            <p><strong>Status:</strong> Confirmed</p>
           </div>
         </div>
 
         <div className="mt-6 flex gap-4">
-  <a
-    href="/"
-    className="rounded-lg bg-sky-700 px-6 py-3 text-white hover:bg-sky-800"
-  >
-    Back to Home
-  </a>
+          <a
+            href="/"
+            className="rounded-lg bg-sky-700 px-6 py-3 text-white hover:bg-sky-800"
+          >
+            Back to Home
+          </a>
 
-  <a
-    href="/my-bookings"
-    className="rounded-lg bg-green-600 px-6 py-3 text-white hover:bg-green-700"
-  >
-    View My Bookings
-  </a>
-</div>
+          <a
+            href="/my-bookings"
+            className="rounded-lg bg-green-600 px-6 py-3 text-white hover:bg-green-700"
+          >
+            View My Bookings
+          </a>
+        </div>
       </div>
     </main>
+  );
+}
+
+export default function BookingSuccessPage() {
+  return (
+    <Suspense fallback={<div className="p-10">Loading...</div>}>
+      <BookingSuccessContent />
+    </Suspense>
   );
 }

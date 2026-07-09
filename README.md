@@ -1,36 +1,138 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+#  Airline Booking System
 
-## Getting Started
+A full-stack Airline Booking System built using **Next.js**, **React**, **MongoDB Atlas**, **Tailwind CSS**, and **REST APIs**. The application enables users to search for flights, book tickets, manage reservations, and cancel bookings through a responsive and user-friendly interface.
 
-First, run the development server:
+##  Live Demo
+
+ **Live Website:** https://airline-booking-system-nine.vercel.app/
+
+ **GitHub Repository:** https://github.com/Lazyy00ru/airline-booking-system
+
+---
+
+##  Overview
+
+The Airline Booking System was developed to demonstrate full-stack web development skills by creating a modern airline reservation platform. The application combines a responsive frontend with a cloud-hosted database and RESTful APIs to provide users with a seamless booking experience.
+
+---
+
+## Features
+
+- Search available flights
+- Book flight reservations
+- View booking details
+- Manage existing bookings
+- Cancel bookings
+- Responsive design for desktop and mobile devices
+- Cloud-hosted MongoDB database
+- Deployed on Vercel
+
+---
+
+## Tech Stack
+
+### Frontend
+- Next.js
+- React
+- Tailwind CSS
+
+### Backend
+- Next.js API Routes
+- REST APIs
+
+### Database
+- MongoDB Atlas
+
+### Deployment
+- Vercel
+
+### Development Tools
+- Git
+- GitHub
+- Visual Studio Code
+
+---
+
+## How the Technologies Were Applied
+
+- **Next.js** was used as the primary framework to build the application, providing page routing and backend API routes within a single project.
+- **React** was used to develop reusable and interactive user interface components, including the flight search, booking forms, booking management, and booking confirmation pages.
+- **MongoDB Atlas** served as the cloud database for storing flight schedules, customer information, and booking records while supporting CRUD (Create, Read, Update, Delete) operations.
+- **Tailwind CSS** was used to create a modern, responsive, and consistent user interface across all pages.
+- **REST APIs** enabled communication between the frontend and backend, allowing users to search for flights, create bookings, retrieve booking information, update reservations, and cancel bookings.
+- **Vercel** was used to deploy and host the application, making it accessible online.
+
+---
+
+
+## Installation
+
+### Clone the repository
+
+```bash
+git clone https://github.com/Lazyy00ru/airline-booking-system.git
+```
+
+### Navigate to the project folder
+
+```bash
+cd airline-booking-system
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Start the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open your browser and visit:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## Learning Outcomes
 
-To learn more about Next.js, take a look at the following resources:
+Through this project, I gained practical experience in:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Full-stack web application development
+- Next.js App Router
+- React component development
+- REST API development
+- MongoDB Atlas integration
+- CRUD operations
+- Responsive UI design with Tailwind CSS
+- Git and GitHub version control
+- Deploying applications using Vercel
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## Future Improvements
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- User authentication and authorization
+- Online payment gateway integration
+- Seat selection functionality
+- Email booking confirmation
+- Admin dashboard
+- Flight filtering and sorting
+- Real-time flight availability
+- Booking history
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## Author
+
+**Su Min Wai**
+
+Bachelor of Information Sciences (Computer Science & Information Technology)  
+Massey University
+
+GitHub: https://github.com/Lazyy00ru
